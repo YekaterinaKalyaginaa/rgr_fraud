@@ -1,0 +1,7 @@
+model_id,model,f1
+ML4,ML4 — Random Forest (бэггинг),0.9999
+ML5,ML5 — Stacking (стэкинг),0.9999
+ML2,ML2 — Gradient Boosting (бустинг),0.9975
+ML6,ML6 — MLPClassifier (глубокая НС),0.9946
+ML3,ML3 — CatBoost,0.9891
+ML1,ML1 — Logistic Regression (классическая),0.7176

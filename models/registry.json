@@ -1,0 +1,45 @@
+[
+  {
+    "model_id": "ML1",
+    "display_name": "ML1 — Logistic Regression (классическая)",
+    "kind": "sklearn_joblib",
+    "path": "models/ml1_logreg.joblib",
+    "f1": 0.7175800619275491
+  },
+  {
+    "model_id": "ML2",
+    "display_name": "ML2 — Gradient Boosting (бустинг)",
+    "kind": "sklearn_joblib",
+    "path": "models/ml2_gbc.joblib",
+    "f1": 0.9975062344139651
+  },
+  {
+    "model_id": "ML3",
+    "display_name": "ML3 — CatBoost (продвинутый бустинг)",
+    "kind": "catboost",
+    "path": "models/ml3_catboost.cbm",
+    "preprocess_path": "models/preprocess.joblib",
+    "f1": 0.9890520241025206
+  },
+  {
+    "model_id": "ML4",
+    "display_name": "ML4 — Random Forest (бэггинг)",
+    "kind": "sklearn_joblib",
+    "path": "models/ml4_rf.joblib",
+    "f1": 0.9998569671310468
+  },
+  {
+    "model_id": "ML5",
+    "display_name": "ML5 — Stacking (стэкинг)",
+    "kind": "sklearn_joblib",
+    "path": "models/ml5_stack.joblib",
+    "f1": 0.9998569671310468
+  },
+  {
+    "model_id": "ML6",
+    "display_name": "ML6 — MLPClassifier (глубокая НС)",
+    "kind": "sklearn_joblib",
+    "path": "models/ml6_mlp.joblib",
+    "f1": 0.9945706816810779
+  }
+]
